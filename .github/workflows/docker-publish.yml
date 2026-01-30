@@ -50,6 +50,6 @@ jobs:
           platforms: linux/amd64
           tags: |
             ${{ env.DOCKER_HUB_REPO }}:latest
-            ${{ env.DOCKER_HUB_REPO }}:${{ env.TIMAGE_TAG }}
+            ${{ env.DOCKER_HUB_REPO }}:${{ env.IMAGE_TAG }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
