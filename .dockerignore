@@ -1,0 +1,6 @@
+.git/
+.github/
+.gitignore
+README.MD
+build.sh
+run.sh
